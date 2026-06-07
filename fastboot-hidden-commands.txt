@@ -1,0 +1,368 @@
+## mojito_global_images_V14.0.9.0.SKGMIXM_20240616.0000.00_12.0_global
+# Device: Redmi Note 10  
+# Platform: Qualcomm
+
+fastboot oem CmdOemGetSim               # Retrieves the current SIM slot status or configuration.
+fastboot oem CmdOemSetSim               # Sets or switches the active SIM slot configuration.
+fastboot oem device-info                # Displays hardware information, bootloader lock status, and verify status.
+fastboot oem disable-charger-screen     # Disables the charging animation/UI when the device is powered off and plugged in.
+fastboot oem display-cmdline            # Shows the kernel command line arguments used during the boot process.
+fastboot oem edl                        # Reboots the device into Emergency Download Mode (Qualcomm EDL).
+fastboot oem enable-charger-screen      # Enables the visual charging UI when the device is off and charging.
+fastboot oem fbreason                   # Displays the reason for the last boot into Fastboot mode.
+fastboot oem get-last-kmsg              # Dumps the kernel log from the previous session for debugging crashes.
+fastboot oem get-last-pmsg              # Retrieves persistent platform logs from the last session.
+fastboot oem getlog                     # Extracts general system or bootloader logs.
+fastboot oem lock                       # Relocks the device bootloader (requires official firmware).
+fastboot oem off-mode-charge            # Controls whether the device boots to system or stays off when plugged into power.
+fastboot oem poweroff                   # Shuts down the device completely.
+fastboot oem select-display-panel       # Manually selects or overrides the display panel driver.
+fastboot oem unlock                     # Initiates the bootloader unlocking process.
+
+---
+
+## spesn_global_images_OS1.0.11.0.TGKMIXM_13.0
+# Device: Redmi Note 11  
+# Platform: Qualcomm
+
+fastboot oem CmdOemGetSim               # Retrieves the current SIM slot status or configuration.
+fastboot oem CmdOemSetSim               # Sets or switches the active SIM slot configuration.
+fastboot oem device-info                # Displays hardware info and bootloader/tamper status.
+fastboot oem disable-charger-screen     # Disables the visual charging screen in off-mode.
+fastboot oem display-cmdline            # Displays the parameters passed to the kernel at boot.
+fastboot oem edl                        # Forces the device into Emergency Download Mode.
+fastboot oem enable-charger-screen      # Restores the visual charging screen in off-mode.
+fastboot oem erase-vb-index             # Clears the Verified Boot index (often used in rollback protection).
+fastboot oem fbreason                   # Provides the trigger reason for the current fastboot session.
+fastboot oem getguid                    # Displays the unique Global Unique Identifier for the device.
+fastboot oem getlog                     # Dumps diagnostic logs from the bootloader.
+fastboot oem lkmsg                      # Retrieves the Little Kernel (bootloader) log messages.
+fastboot oem lock                       # Relocks the device bootloader.
+fastboot oem lpmsg                      # Retrieves persistent pmsg logs from the buffer.
+fastboot oem off-mode-charge            # Toggles behavior when charging while the device is off.
+fastboot oem poweroff                   # Powers down the device.
+fastboot oem select-display-panel       # Forces the use of a specific display driver profile.
+fastboot oem unlock                     # Unlocks the bootloader.
+
+---
+
+## charoite_global_images_OS2.0.210.0.VPFMIXM_15.0
+# Device: Redmi Note 15 Pro (charoite)
+# Platform: MediaTek Helio G200 Ultra (4G)
+
+fastboot oem allow-wipe-userdata        # Checks if the device permits a user data wipe via fastboot.
+fastboot oem allow-wipe-userdata no     # Disables the permission to wipe user data via fastboot.
+fastboot oem allow-wipe-userdata yes    # Enables the permission to wipe user data via fastboot.
+fastboot oem cdms                       # Related to Cloud Device Management Service or carrier locks.
+fastboot oem chkmtklks                  # Checks the status of MediaTek's proprietary Lock State (LKS).
+fastboot oem dump_pllk_log              # Dumps the log from the Preloader/Little Kernel for MediaTek.
+fastboot oem expdb                      # Accesses the "Exception Database" partition for crash logs.
+fastboot oem fbreason                   # Shows why the device is currently in fastboot mode.
+fastboot oem get_socid                  # Displays the System-on-Chip (Processor) unique ID.
+fastboot oem get_token                  # Generates a device-specific token for official unlocking.
+fastboot oem lks                        # Displays the current MediaTek Lock Status.
+fastboot oem lock                       # Relocks the bootloader.
+fastboot oem mrdump                     # Controls the MediaTek RAM Dump utility for debugging.
+fastboot oem mrdump_chkimg              # Verifies the integrity of a RAM dump image.
+fastboot oem mrdump_fallocate           # Allocates space on storage for a RAM dump.
+fastboot oem mrdump_out_set             # Configures the output path for RAM dumps.
+fastboot oem oemgetsim                  # Retrieves SIM slot configuration data.
+fastboot oem oemsetsim                  # Configures SIM slot settings.
+fastboot oem off-mode-charge            # Controls the off-state charging behavior.
+fastboot oem p2u                        # Toggles sending logs to the hardware serial UART port.
+fastboot oem p2u off!                   # Disables serial UART logging.
+fastboot oem p2u on!                    # Enables serial UART logging.
+fastboot oem poweroff                   # Shuts down the device.
+fastboot oem printk-ratelimit           # Shows the limit for kernel message printing.
+fastboot oem printk-ratelimit off!      # Disables the rate limit for kernel message printing.
+fastboot oem printk-ratelimit on!       # Enables the rate limit for kernel message printing.
+fastboot oem setmtklks                  # Modifies the MediaTek proprietary lock state.
+fastboot oem ultraflash:                # Command prefix for high-speed flashing protocols.
+fastboot oem ultraflash_en              # Enables the "Ultra Flash" high-speed mode.
+fastboot oem unlock                     # Unlocks the bootloader.
+fastboot oem usb2jtag                   # Switches the USB port to JTAG mode for hardware debugging.
+
+---
+
+## creek_global_images_OS3.0.10.0.WBOMIXM_16.0
+# Device: Redmi 15 / POCO M7 (creek)
+# Platform: Qualcomm Snapdragon 685 (4G)
+
+fastboot oem audio-framework            # Accesses or configures audio hardware framework settings.
+fastboot oem catrb                      # Checks Anti-RollBack (ARB) version index.
+fastboot oem device-info                # Shows bootloader lock and hardware status.
+fastboot oem disable-charger-screen     # Stops the charging screen from showing while powered off.
+fastboot oem disable-ipc-logging        # Stops Inter-Process Communication logging.
+fastboot oem edl                        # Enters Qualcomm Emergency Download Mode.
+fastboot oem enable-charger-screen      # Allows the charging screen to show while powered off.
+fastboot oem enable-ipc-logging         # Starts Inter-Process Communication logging for debugging.
+fastboot oem erase-vb-index             # Clears Verified Boot metadata for partitions.
+fastboot oem fbreason                   # Shows why the device entered fastboot.
+fastboot oem getguid                    # Retrieves the device's unique identifier.
+fastboot oem ipc-logging                # Queries the status of Inter-Process Communication logs.
+fastboot oem lkmsg                      # Shows the Little Kernel bootloader logs.
+fastboot oem lock                       # Relocks the bootloader.
+fastboot oem lpmsg                      # Retrieves persistent pmsg system logs.
+fastboot oem off-mode-charge            # Controls device behavior when plugged in while off.
+fastboot oem poweroff                   # Shuts down the device.
+fastboot oem select-display-panel       # Manually sets the hardware display panel index.
+fastboot oem set-gpu-preemption         # Sets GPU task priority/preemption levels for debugging.
+fastboot oem set-hw-fence-value         # Configures hardware synchronization "fence" values.
+fastboot oem uart-enable                # Enables serial console output via hardware pins.
+fastboot oem uefilog                    # Dumps logs from the UEFI boot environment.
+fastboot oem unlock                     # Unlocks the bootloader.
+
+---
+
+## dew_global_images_OS2.0.217.0.VBNMIXM_15.0
+# Device: Redmi 15C / POCO C85 (dew)
+# Platform: MediaTek Helio G81 Ultra (4G)
+
+fastboot oem allow-wipe-userdata        # Checks permission for factory resetting via fastboot.
+fastboot oem allow-wipe-userdata no     # Denies factory resetting via fastboot.
+fastboot oem allow-wipe-userdata yes    # Allows factory resetting via fastboot.
+fastboot oem cdms                       # Cloud/Carrier device management service settings.
+fastboot oem chkmtklks                  # Checks the MediaTek lock status.
+fastboot oem dump_pllk_log              # Dumps Preloader and Little Kernel logs.
+fastboot oem expdb                      # Accesses exception database for crash data.
+fastboot oem fbreason                   # Displays why fastboot was triggered.
+fastboot oem get_socid                  # Shows the processor's unique ID.
+fastboot oem get_token                  # Gets the unlock token for MediaTek devices.
+fastboot oem key                        # Used for managing or verifying RPMB/security keys.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lks                        # Shows MediaTek lock status.
+fastboot oem lock                       # Relocks the bootloader.
+fastboot oem lpmsg                      # Shows persistent RAM logs.
+fastboot oem mrdump                     # MediaTek RAM dump configuration.
+fastboot oem mrdump_chkimg              # Verifies integrity of a RAM dump.
+fastboot oem mrdump-file-allocate       # Allocates file space for crash logs.
+fastboot oem mrdump-output-set          # Sets the destination for the RAM dump file.
+fastboot oem off-mode-charge            # Manages off-state charging behavior.
+fastboot oem p2u                        # Prints logs to the UART serial interface.
+fastboot oem poweroff                   # Shuts down the device.
+fastboot oem printk-ratelimit           # Manages kernel message logging limits.
+fastboot oem scp_log_thru_ap_uart       # Routes SCP logs through the Application Processor UART.
+fastboot oem scp_status                 # Displays the status of the System Control Processor.
+fastboot oem setmtklks                  # Configures MediaTek lock settings.
+fastboot oem ultraflash:                # Prefix for high-speed flashing.
+fastboot oem ultraflash_en              # Enables high-speed flashing.
+fastboot oem unlock                     # Unlocks the bootloader.
+fastboot oem usb2jtag                   # Enables JTAG debugging via the USB port.
+
+---
+
+## flourite_global_images_OS2.0.208.0.VPRMIXM_15.0
+# Device: Redmi Note 15 Pro+ 5G (flourite)
+# Platform: Qualcomm Snapdragon 7s Gen 4 (5G)
+
+fastboot oem allow-wipe-userdata        # Queries if wiping data via fastboot is permitted.
+fastboot oem audio-framework            # Configures audio hardware framework parameters.
+fastboot oem cmd                        # Sends raw commands to the bootloader console.
+fastboot oem device-info                # Displays lock and hardware status.
+fastboot oem disable-charger-screen     # Turns off charging UI in off-state.
+fastboot oem dm-verity-enforcing        # Sets the status of partition integrity enforcement.
+fastboot oem edl                        # Boots into Emergency Download Mode.
+fastboot oem enable-charger-screen      # Turns on charging UI in off-state.
+fastboot oem fbreason                   # Shows the reason for entering fastboot.
+fastboot oem getguid                    # Shows the Global Unique Identifier.
+fastboot oem hwid                       # Displays the Hardware ID revision.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lock                       # Relocks the bootloader.
+fastboot oem lpmsg                      # Retrieves persistent platform logs.
+fastboot oem off-mode-charge            # Toggles behavior for charging when powered down.
+fastboot oem poweroff                   # Powers off the device.
+fastboot oem ramdump                    # Triggers or manages memory dumps.
+fastboot oem ramdump fat                # Formats or prepares a FAT partition for RAM dumps.
+fastboot oem select-display-panel       # Manually selects the display panel driver.
+fastboot oem set-gpu-preemption         # Sets GPU scheduling priority.
+fastboot oem set-hw-fence-value         # Adjusts display synchronization hardware fences.
+fastboot oem uart-enable                # Enables hardware serial debugging.
+fastboot oem uefilog                    # Retrieves logs from the UEFI layer.
+fastboot oem unlock                     # Unlocks the bootloader.
+
+---
+
+## kunzite_global_images_OS3.0.1.0.WPQMIXM_16.0
+# Device: Redmi Note 15 5G (kunzite)
+# Platform: Qualcomm Snapdragon 6 Gen 3 (5G)
+
+fastboot oem allow-wipe-userdata        # Checks if userdata wipe is allowed via fastboot.
+fastboot oem bootargs                   # Displays the current boot arguments passed to the OS.
+fastboot oem device-info                # Shows device security and hardware info.
+fastboot oem disable-charger-screen     # Disables charging screen when off.
+fastboot oem edl                        # Reboots into EDL mode.
+fastboot oem enable-charger-screen      # Enables charging screen when off.
+fastboot oem erase-vb-index             # Resets verified boot versioning.
+fastboot oem fbreason                   # Shows fastboot trigger reason.
+fastboot oem getguid                    # Displays unique device ID.
+fastboot oem hwid                       # Displays hardware version.
+fastboot oem idmgr-check-auth-token     # Verifies an ID Manager authentication token.
+fastboot oem idmgr-get-token            # Retrieves a token from the ID Manager.
+fastboot oem idmgr-set-auth-token       # Writes an authentication token to the ID Manager.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lock                       # Relocks the bootloader.
+fastboot oem lpmsg                      # Shows persistent platform logs.
+fastboot oem oemgetsim                  # Retrieves SIM slot status.
+fastboot oem oemsetsim                  # Sets SIM slot status.
+fastboot oem off-mode-charge            # Toggles off-mode charging behavior.
+fastboot oem poweroff                   # Shuts down the device.
+fastboot oem setbootargs +xxx           # Appends custom arguments to the bootloader.
+fastboot oem set-gpu-preemption         # Sets GPU task scheduling behavior.
+fastboot oem set-hw-fence-value         # Configures display sync values.
+fastboot oem uart-enable                # Enables serial logging.
+fastboot oem uefilog                    # Dumps UEFI boot logs.
+fastboot oem unlock                     # Unlocks the bootloader.
+
+---
+
+## lapis_global_images_OS3.0.2.0.WPPMIXM_16.0
+# Device: Redmi Note 15 Pro 5G (lapis)
+# Platform: MediaTek Dimensity 7400 Ultra (5G)
+
+fastboot oem allow-wipe-userdata        # Checks wipe permission status.
+fastboot oem allow-wipe-userdata no     # Disables wipe permission.
+fastboot oem allow-wipe-userdata yes    # Enables wipe permission.
+fastboot oem cdms                       # Cloud Device Management settings.
+fastboot oem chkmtklks                  # Checks MTK lock status.
+fastboot oem dump_pllk_log              # Dumps Preloader logs.
+fastboot oem expdb                      # Exception database access for crash logs.
+fastboot oem fbreason                   # Fastboot entry reason.
+fastboot oem flash_check                # Verifies the integrity of the flashed partitions.
+fastboot oem get_socid                  # Shows SoC ID.
+fastboot oem get_token                  # Gets MTK unlock token.
+fastboot oem lks                        # MediaTek lock status.
+fastboot oem lock                       # Relocks bootloader.
+fastboot oem mrdump                     # RAM dump controls.
+fastboot oem mrdump_chkimg              # Verifies RAM dump image.
+fastboot oem mrdump_fallocate           # Allocates dump storage space.
+fastboot oem mrdump_out_set             # Sets dump destination.
+fastboot oem norts_mrdump               # Configures RAM dump for No RTS mode.
+fastboot oem oemgetcountry              # Retrieves the region/country code.
+fastboot oem oemsetcountry              # Changes the region/country code.
+fastboot oem off-mode-charge            # Toggles off-mode charging behavior.
+fastboot oem p2u                        # Print to UART serial.
+fastboot oem p2u off!                   # UART off.
+fastboot oem p2u on!                    # UART on.
+fastboot oem poweroff                   # Shuts down device.
+fastboot oem printk-ratelimit           # Manages log rate limits.
+fastboot oem printk-ratelimit off!      # Disables log limits.
+fastboot oem printk-ratelimit on!       # Enables log limits.
+fastboot oem setmtklks                  # Sets MTK lock status.
+fastboot oem shouhoujiance              # Triggers "After-sales detection" diagnostic mode.
+fastboot oem ultraflash:                # High-speed flash command prefix.
+fastboot oem ultraflash_en              # Enables high-speed flash.
+fastboot oem unlock                     # Unlocks bootloader.
+fastboot oem usb2jtag                   # USB to JTAG mode.
+fastboot oem usbdump_timeout_set        # Sets timeout for USB-based memory dumps.
+
+---
+
+## spinel_global_images_OS2.0.212.0.VPGMIXM_15.0
+# Device: Redmi Note 15 (spinel)
+# Platform: MediaTek Helio G100 Ultra (4G)
+
+fastboot oem allow-wipe-userdata        # Checks wipe permission.
+fastboot oem allow-wipe-userdata no     # Disables wipe permission.
+fastboot oem allow-wipe-userdata yes    # Enables wipe permission.
+fastboot oem cdms                       # Cloud management settings.
+fastboot oem chkmtklks                  # Checks MTK lock status.
+fastboot oem dump_pllk_log              # Dumps Preloader logs.
+fastboot oem fbreason                   # Fastboot entry reason.
+fastboot oem get_socid                  # Displays SoC ID.
+fastboot oem get_token                  # Gets MTK unlock token.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lks                        # MediaTek lock status.
+fastboot oem lock                       # Relocks bootloader.
+fastboot oem lpmsg                      # Persistent platform logs.
+fastboot oem mrdump                     # RAM dump controls.
+fastboot oem mrdump_chkimg              # Verifies RAM dump.
+fastboot oem mrdump_fallocate           # Allocates dump storage.
+fastboot oem mrdump_out_set             # Sets dump destination.
+fastboot oem oemgetsim                  # Retrieves SIM slot info.
+fastboot oem oemsetsim                  # Sets SIM slot info.
+fastboot oem off-mode-charge            # Toggles off-mode charging.
+fastboot oem p2u                        # Print to UART.
+fastboot oem p2u off!                   # UART off.
+fastboot oem p2u on!                    # UART on.
+fastboot oem poweroff                   # Shuts down.
+fastboot oem printk-ratelimit           # Log limit management.
+fastboot oem printk-ratelimit off!      # Log limit off.
+fastboot oem printk-ratelimit on!       # Log limit on.
+fastboot oem setmtklks                  # Sets MTK lock status.
+fastboot oem ultraflash:                # High-speed flash prefix.
+fastboot oem ultraflash_en              # Enables high-speed flash.
+fastboot oem unlock                     # Unlocks bootloader.
+fastboot oem usb2jtag                   # USB to JTAG mode.
+
+---
+
+## spring_global_images_OS3.0.3.0.WOUMIXM_16.0
+# Device: Redmi 15 5G / 15R 5G / POCO M7 Plus 5G (spring)
+# Platform: Qualcomm Snapdragon 6s Gen 3 (5G)
+
+fastboot oem audio-framework            # Audio hardware settings.
+fastboot oem bootargs                   # Displays boot arguments.
+fastboot oem catrb                      # Check Anti-Rollback status.
+fastboot oem CmdOemGetSim               # Retrieves SIM status.
+fastboot oem CmdOemSetSim               # Sets SIM status.
+fastboot oem device-info                # Displays lock and hardware status.
+fastboot oem disable-charger-screen     # Turns off charging UI when off.
+fastboot oem edl                        # Enters EDL mode.
+fastboot oem enable-charger-screen      # Turns on charging UI when off.
+fastboot oem erase-vb-index             # Resets verified boot index.
+fastboot oem fbreason                   # Reason for fastboot entry.
+fastboot oem getguid                    # Shows unique device ID.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lock                       # Relocks bootloader.
+fastboot oem lpmsg                      # Persistent platform logs.
+fastboot oem off-mode-charge            # Off-mode charging toggle.
+fastboot oem poweroff                   # Shuts down.
+fastboot oem select-display-panel       # Display driver selection.
+fastboot oem setbootargs +xxx           # Adds custom boot arguments.
+fastboot oem set-gpu-preemption         # GPU task priority settings.
+fastboot oem set-hw-fence-value         # Display hardware sync settings.
+fastboot oem uart-enable                # Enables serial debugging.
+fastboot oem uefilog                    # Dumps UEFI boot logs.
+fastboot oem unlock                     # Unlocks bootloader.
+
+---
+
+## tornado_global_images_OS3.0.1.0.WPOMIXM_16.0
+# Device: Redmi 15C 5G / 15R 5G / POCO C85 5G (tornado)
+# Platform: MediaTek Dimensity 6300 (5G)
+
+fastboot oem allow-wipe-userdata        # Checks wipe permission.
+fastboot oem allow-wipe-userdata no     # Disables wipe permission.
+fastboot oem allow-wipe-userdata yes    # Enables wipe permission.
+fastboot oem cdms                       # Cloud management settings.
+fastboot oem CmdOemGetSim               # Retrieves SIM status.
+fastboot oem CmdOemSetSim               # Sets SIM status.
+fastboot oem dump_pllk_log              # Dumps Preloader logs.
+fastboot oem expdb                      # Accesses exception database.
+fastboot oem fbreason                   # Fastboot entry reason.
+fastboot oem flash_check                # Verifies partition integrity.
+fastboot oem get_socid                  # Shows SoC ID.
+fastboot oem get_token                  # Gets MTK unlock token.
+fastboot oem lkmsg                      # Shows Little Kernel logs.
+fastboot oem lks                        # MediaTek lock status.
+fastboot oem lock                       # Relocks bootloader.
+fastboot oem lpmsg                      # Persistent platform logs.
+fastboot oem mrdump                     # RAM dump controls.
+fastboot oem mrdump_chkimg              # Verifies RAM dump.
+fastboot oem mrdump_fallocate           # Allocates dump storage.
+fastboot oem mrdump_out_set             # Sets dump destination.
+fastboot oem norts_mrdump               # Configures "No RTS" RAM dump mode.
+fastboot oem oemgetcountry              # Gets country code.
+fastboot oem oemsetcountry              # Sets country code.
+fastboot oem off-mode-charge            # Toggles off-mode charging.
+fastboot oem p2u                        # Print to UART.
+fastboot oem p2u off!                   # UART off.
+fastboot oem p2u on!                    # UART on.
+fastboot oem poweroff                   # Shuts down.
+fastboot oem printk-ratelimit           # Log limit management.
+fastboot oem printk-ratelimit off!      # Log limit off.
+fastboot oem printk-ratelimit on!       # Log limit on.
+fastboot oem ultraflash:                # High-speed flash prefix.
+fastboot oem ultraflash_en              # Enables high-speed flash.
+fastboot oem unlock                     # Unlocks bootloader.
+fastboot oem usb2jtag                   # USB to JTAG mode.
